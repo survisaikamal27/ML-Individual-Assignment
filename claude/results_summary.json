@@ -1,0 +1,166 @@
+[
+  {
+    "model": "random_forest_plain_test23",
+    "f1": 0.6903,
+    "specificity": 0.8957,
+    "accuracy": 0.8023,
+    "precision": 0.7647,
+    "recall_sensitivity": 0.629,
+    "balanced_accuracy": 0.7623,
+    "roc_auc": 0.8625,
+    "log_loss": 0.4422,
+    "confusion_matrix": {
+      "tn": 103,
+      "fp": 12,
+      "fn": 23,
+      "tp": 39
+    },
+    "error_notes": "23 false negatives, 12 false positives out of 177 test cases. Glucose: missed-diabetic mean 118.0 vs caught-diabetic mean 153.9; false-alarm mean 134.6 vs true-negative mean 102.0; BMI: missed-diabetic mean 33.4 vs caught-diabetic mean 35.6; false-alarm mean 34.7 vs true-negative mean 28.7"
+  },
+  {
+    "model": "xgboost_plain_test23",
+    "f1": 0.6435,
+    "specificity": 0.8609,
+    "accuracy": 0.7684,
+    "precision": 0.6981,
+    "recall_sensitivity": 0.5968,
+    "balanced_accuracy": 0.7288,
+    "roc_auc": 0.825,
+    "log_loss": 0.636,
+    "confusion_matrix": {
+      "tn": 99,
+      "fp": 16,
+      "fn": 25,
+      "tp": 37
+    },
+    "error_notes": "25 false negatives, 16 false positives out of 177 test cases. Glucose: missed-diabetic mean 125.4 vs caught-diabetic mean 150.8; false-alarm mean 133.1 vs true-negative mean 100.9; BMI: missed-diabetic mean 34.5 vs caught-diabetic mean 35.0; false-alarm mean 33.6 vs true-negative mean 28.7"
+  },
+  {
+    "model": "random_forest_tuned_test23",
+    "f1": 0.6903,
+    "specificity": 0.8957,
+    "accuracy": 0.8023,
+    "precision": 0.7647,
+    "recall_sensitivity": 0.629,
+    "balanced_accuracy": 0.7623,
+    "roc_auc": 0.8625,
+    "log_loss": 0.4422,
+    "confusion_matrix": {
+      "tn": 103,
+      "fp": 12,
+      "fn": 23,
+      "tp": 39
+    },
+    "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 1,
+      "clf__n_estimators": 100
+    },
+    "error_notes": "23 false negatives, 12 false positives out of 177 test cases. Glucose: missed-diabetic mean 118.0 vs caught-diabetic mean 153.9; false-alarm mean 134.6 vs true-negative mean 102.0; BMI: missed-diabetic mean 33.4 vs caught-diabetic mean 35.6; false-alarm mean 34.7 vs true-negative mean 28.7"
+  },
+  {
+    "model": "xgboost_tuned_test23",
+    "f1": 0.6909,
+    "specificity": 0.913,
+    "accuracy": 0.8079,
+    "precision": 0.7917,
+    "recall_sensitivity": 0.6129,
+    "balanced_accuracy": 0.763,
+    "roc_auc": 0.8627,
+    "log_loss": 0.4451,
+    "confusion_matrix": {
+      "tn": 105,
+      "fp": 10,
+      "fn": 24,
+      "tp": 38
+    },
+    "best_params": {
+      "clf__learning_rate": 0.05,
+      "clf__max_depth": 6,
+      "clf__n_estimators": 100
+    },
+    "error_notes": "24 false negatives, 10 false positives out of 177 test cases. Glucose: missed-diabetic mean 119.1 vs caught-diabetic mean 154.2; false-alarm mean 137.1 vs true-negative mean 102.5; BMI: missed-diabetic mean 35.1 vs caught-diabetic mean 34.6; false-alarm mean 35.0 vs true-negative mean 28.8"
+  },
+  {
+    "model": "random_forest_plain_test33",
+    "f1": 0.6234,
+    "specificity": 0.897,
+    "accuracy": 0.7717,
+    "precision": 0.7385,
+    "recall_sensitivity": 0.5393,
+    "balanced_accuracy": 0.7181,
+    "roc_auc": 0.8349,
+    "log_loss": 0.4784,
+    "confusion_matrix": {
+      "tn": 148,
+      "fp": 17,
+      "fn": 41,
+      "tp": 48
+    },
+    "error_notes": "41 false negatives, 17 false positives out of 254 test cases. Glucose: missed-diabetic mean 124.2 vs caught-diabetic mean 149.6; false-alarm mean 133.4 vs true-negative mean 103.1; BMI: missed-diabetic mean 34.6 vs caught-diabetic mean 35.8; false-alarm mean 35.4 vs true-negative mean 29.2"
+  },
+  {
+    "model": "xgboost_plain_test33",
+    "f1": 0.6154,
+    "specificity": 0.8848,
+    "accuracy": 0.7638,
+    "precision": 0.7164,
+    "recall_sensitivity": 0.5393,
+    "balanced_accuracy": 0.7121,
+    "roc_auc": 0.8061,
+    "log_loss": 0.7103,
+    "confusion_matrix": {
+      "tn": 146,
+      "fp": 19,
+      "fn": 41,
+      "tp": 48
+    },
+    "error_notes": "41 false negatives, 19 false positives out of 254 test cases. Glucose: missed-diabetic mean 124.0 vs caught-diabetic mean 150.4; false-alarm mean 137.2 vs true-negative mean 102.2; BMI: missed-diabetic mean 34.8 vs caught-diabetic mean 35.6; false-alarm mean 32.3 vs true-negative mean 29.5"
+  },
+  {
+    "model": "random_forest_tuned_test33",
+    "f1": 0.6282,
+    "specificity": 0.8909,
+    "accuracy": 0.7717,
+    "precision": 0.7313,
+    "recall_sensitivity": 0.5506,
+    "balanced_accuracy": 0.7207,
+    "roc_auc": 0.8479,
+    "log_loss": 0.4616,
+    "confusion_matrix": {
+      "tn": 147,
+      "fp": 18,
+      "fn": 40,
+      "tp": 49
+    },
+    "best_params": {
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 3,
+      "clf__n_estimators": 300
+    },
+    "error_notes": "40 false negatives, 18 false positives out of 254 test cases. Glucose: missed-diabetic mean 123.3 vs caught-diabetic mean 150.3; false-alarm mean 137.8 vs true-negative mean 102.6; BMI: missed-diabetic mean 33.5 vs caught-diabetic mean 36.7; false-alarm mean 34.4 vs true-negative mean 29.2"
+  },
+  {
+    "model": "xgboost_tuned_test33",
+    "f1": 0.6012,
+    "specificity": 0.8485,
+    "accuracy": 0.7441,
+    "precision": 0.6622,
+    "recall_sensitivity": 0.5506,
+    "balanced_accuracy": 0.6995,
+    "roc_auc": 0.808,
+    "log_loss": 0.5912,
+    "confusion_matrix": {
+      "tn": 140,
+      "fp": 25,
+      "fn": 40,
+      "tp": 49
+    },
+    "best_params": {
+      "clf__learning_rate": 0.1,
+      "clf__max_depth": 3,
+      "clf__n_estimators": 300
+    },
+    "error_notes": "40 false negatives, 25 false positives out of 254 test cases. Glucose: missed-diabetic mean 125.4 vs caught-diabetic mean 148.6; false-alarm mean 135.4 vs true-negative mean 101.0; BMI: missed-diabetic mean 34.6 vs caught-diabetic mean 35.7; false-alarm mean 32.3 vs true-negative mean 29.4"
+  }
+]
